@@ -4,6 +4,20 @@ Android mobile application displaying real-time and static telemetry snapshots f
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/cockpit.png" width="180" alt="Cockpit" /><br/><sub>Cockpit</sub></td>
+    <td align="center"><img src="docs/screenshots/battery.png" width="180" alt="Battery & Charging" /><br/><sub>Battery & Charging</sub></td>
+    <td align="center"><img src="docs/screenshots/power-modes.png" width="180" alt="Power Modes" /><br/><sub>Power Modes</sub></td>
+    <td align="center"><img src="docs/screenshots/motor.png" width="180" alt="Motor & Powertrain" /><br/><sub>Motor & Powertrain</sub></td>
+    <td align="center"><img src="docs/screenshots/session-stats.png" width="180" alt="Session Statistics" /><br/><sub>Session Statistics</sub></td>
+  </tr>
+</table>
+
+---
+
 ## Architecture
 
 Built adhering to **Clean Architecture** separated into three distinct layers:
